@@ -394,7 +394,7 @@ Temporary Items
 =======
 # Local
 dist
-/.env
 /.env.*.local
 *._local.ts
 node_modules/
+config.bat
